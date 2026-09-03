@@ -26,6 +26,8 @@ import pyarrow
 import pyarrow.flight
 
 
+import utils.transport
+import utils.session
 class FlightServer(pyarrow.flight.FlightServerBase):
     def __init__(self, host="localhost", location=None,
                  tls_certificates=None, verify_client=False,
