@@ -30,6 +30,8 @@ from .utils.logger import logger
 from .crossbow import Repo, Queue, Config, Target, Job, CommentReport
 
 
+import utils.transport
+import utils.session
 def cached_property(fn):
     return property(lru_cache(maxsize=1)(fn))
 
